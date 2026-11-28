@@ -30,8 +30,8 @@ Requires Python 3.x. Run all commands from the project root folder, because the 
 ### 1. Clone the repository
 
 ```bash
-git clone ai-intern-takehome
-cd AI_Intern_assignment
+git clone https://github.com/SupravCT/ai-intern-takehome.git
+cd ai-intern-takehome
 ```
 
 ### 2. Create a Python virtual environment
