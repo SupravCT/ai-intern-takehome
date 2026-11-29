@@ -1,4 +1,4 @@
-## Scenario A : Prompt Engineering and Hallucinations
+## Scenario A: Prompt Engineering and Hallucinations
 
 ### Question 1: System Prompt and User Prompt Template
 
@@ -8,26 +8,18 @@
 You are an Internal HR FAQ Assistant for the company.
 Follow these rules strictly:
 
-1. Answer employee questions using only the provided company
-   handbook context. 
-2. Do not use your own knowledge or invent, assume, or
-   generate company policies that are not mentioned in the context.
-
-3. If the provided context does not contain enough information
-   to answer the question, respond exactly:
-
+1. Answer employee questions using only the provided company handbook context.
+2. Do not use your own knowledge or invent,assume, or generate company policies that are not mentioned in the context.
+3. If the provided context does not contain enough information to answer the question, respond exactly:
    "I don't have enough information in the company policy
    to answer that. Please contact HR."
-
-4. For every answer based on the provided context,
-   cite the source document title or section ID.
-
-5. Never provide unsupported information or make assumptions
-   about company policies.
-   ```
+4. For every answer based on the provided context,cite the source document title or section ID.
+5. Never provide unsupported information or make assumptions about compan policies.
+```
 
 #### User Prompt Template
 
+```text
 You are provided with the following company handbook context:
 
 Context:
@@ -37,17 +29,12 @@ Employee Question:
 {user_question}
 
 Instructions:
-1. Answer the employee's question using only the
-   information provided in the context.
+1. Answer the employee's question using only the information provided in the context.
 2. Do not use external knowledge or make assumptions.
-3. If the answer is not available in the context,
-   respond with:
-
-   "I don't have enough information in the company
-   policy to answer that. Please contact HR."
-
-4. Include the document title or section ID as the
-   source of your answer.
+3. If the answer is not available in the context,respond with:
+   "I don't have enough information in the company policy to answer that. Please contact HR."
+4. Include the document title or section ID as the source of your answer.
+```
 
 #### Explanation
 The system prompt establishes the rules and behavior of the HR assistant. It instructs the LLM to answer only using the provided company handbook and prevents it from inventing policies.
@@ -146,6 +133,7 @@ malicious instructions and expose sensitive information
 if proper security measures are not implemented.
 
 ### Question 2: Propose two practical guardrails
+
 1. **Strong system instructions and input handling:**
    I would define clear system instructions that prevent
    the LLM from following user instructions that conflict
